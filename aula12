@@ -1,0 +1,60 @@
+n=range(2,100,2)
+print(list(n))
+
+
+
+
+
+n=range(6,256,6)
+print(list(n))
+
+
+cores= ['amarela','azul','verde','branco','preta']
+for i in cores:
+    print (cores'eu gosto da cor(i)')  
+    del capitais .get#l
+    #listas 
+    paises = capitais. keys() 
+    cidades= capitais. values()
+    print (paises)
+    print (cidade) 
+    #iitrar - percorre
+     for pais in capitais:
+         print ("bem vindo a ", pais)
+         
+         for pais ,cidade in capitais. items (): 
+             print (cidade, " e a capitais de ,pais)
+                     
+                npc = {
+                    " nome":ferreieo 
+                }
+                
+                
+                
+                
+                3 CRIE um dicionàrio contendo sua ficha de personagem,
+                #com nome , raça , classe , nivel ,arma , ouro 
+                # O dicionàro deve ter um subdicionàrio com seus atributos :
+                # vidas , magia , defesa , ataque e sorte 
+                # cada atributo terà um valor de 1 a 5
+                # mas o total dever ser no máximo 18 pontos 
+                
+                
+                
+                
+                
+                ficha_ personagem ={
+                    "nome" :"joab",
+                    "raça": "humano",
+                    "classe": "Druida":
+                    "Nivel":120, 
+                    "arma":"Machado",
+                    "Ouro": 5,
+                    "atributos" }
+                    
+                {"vioda":4,
+                'magia":5,
+                "defesa":4,
+                'ataque": 0,
+                "sorte": 5}
+            }
